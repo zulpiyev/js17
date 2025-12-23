@@ -27,7 +27,25 @@ a {
 li {
     text-align: none;
 }
-
+.lang{
+    background: unset;
+}
+.ru{
+    font-size: 50px;
+    transition: 0.5s;
+}
+.ru.active{
+    display: none;
+    transition: 0.5s;
+}
+.eng{
+     font-size: 50px;
+    transition: 0.5s;
+}
+.eng.active{
+    display: none;
+    transition: 0.5s;
+}   
 .nav__logo {
     font-family: Lexend Deca;
     font-weight: 700;
@@ -222,6 +240,16 @@ li {
 }
 
 .header__section__link {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+}
+
+.header__section__link1 {
     padding: 10px;
     display: flex;
     align-items: center;
@@ -488,7 +516,7 @@ li {
     color: white;
 }
 
-.cards__card-h2 {
+.cards__card_h2 {
     font-weight: 700;
     font-style: Bold;
     font-size: 26px;
@@ -497,6 +525,21 @@ li {
     color: yellow;
 }
 
+.cards__card_h22 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26px;
+    line-height: 41px;
+    text-align: center;
+    color: yellow;
+}.cards__card_h222 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26px;
+    line-height: 41px;
+    text-align: center;
+    color: yellow;
+}
 .cards__cardh4 {
     font-weight: 700;
     font-style: Bold;
@@ -592,6 +635,13 @@ li {
     transform: scale(1.1);
 }
 
+
+.cards__card1:hover {
+    transform: scale(1.1);
+}
+.cards__card2:hover {
+    transform: scale(1.1);
+}
 .exper__cards {
     display: flex;
     align-items: center;
@@ -662,6 +712,7 @@ li {
     width: 222px;
     height: 41px;
     color: white;
+    margin-top: 20px;
 }
 
 .span12 {

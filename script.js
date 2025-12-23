@@ -1,6 +1,6 @@
 const nav = document.querySelector(".nav"),
     sun = document.querySelector(".sun"),
-    navLinks = document.querySelectorAll(".nav__link"),
+    navLinks1 = document.querySelectorAll(".nav__link"),
     nav__list = document.querySelector(".nav__list"),
     nav__logo = document.querySelector(".nav__logo"),
     moon = document.querySelector(".moon"),
@@ -53,13 +53,22 @@ const nav = document.querySelector(".nav"),
     inp = document.querySelector(".inp"),
     bottomh3 = document.querySelector(".bottomh3"),
     bottom__text = document.querySelector(".bottom__text"),
-    textar  =document.querySelector(".textar");
+    textar = document.querySelector(".textar"),
+    header__section__link = document.querySelector(".header__section__link"),
+    header__section__link1 = document.querySelector(".header__section__link1"),
+    cards__card_h2 = document.querySelector(".cards__card_h2"),
+    cards__card_h22 = document.querySelector(".cards__card_h22"),
+    cards__card_h222 = document.querySelector(".cards__card_h222"),
+    btn = document.querySelector(".btn"),
+    span12 = document.querySelector(".span12");
+
+
 
 
 sun.addEventListener("click", () => {
     nav.style = "background-color: gainsboro;"
     nav__logo.style = "color:black;"
-    navLinks.forEach(navLink => {
+    navLinks1.forEach(navLink => {
         navLink.style.color = 'black'
     });
     header__section.style = "background-color: rgba(255, 255, 255, 1);"
@@ -112,11 +121,12 @@ sun.addEventListener("click", () => {
     bottomh3.style = "color:black;"
     bottom__text.style.color = "black"
     textar.style = "background:gainsboro;"
+
 })
 moon.addEventListener("click", () => {
     nav.style = "background-color: rgb(0, 0, 0);"
     nav__logo.style = "color:white;"
-    navLinks.forEach(navLink => {
+    navLinks1.forEach(navLink => {
         navLink.style.color = 'white'
     });
     header__section.style = "background-color: rgba(17, 24, 39, 1);"
@@ -171,4 +181,126 @@ moon.addEventListener("click", () => {
     bottomh3.style = "color:white;"
     bottom__text.style.color = "white"
     textar.style = "   background-color: rgba(31, 41, 55, 1);"
+})
+
+
+const lang = {
+    title: {
+        ru: "РРИВЕТ",
+        eng: "HELLO ",
+    },
+    link: {
+        home: {
+            eng: "home",
+            ru: "dom",
+        },
+    }
+}
+const eng = document.querySelector(".eng"),
+    ru = document.querySelector(".ru"),
+    navLogo = document.querySelector(".nav__logo"),
+    navLinks = document.querySelectorAll(".nav__link");
+
+
+ru.addEventListener("click", () => {
+    eng.classList.remove("active")
+    ru.classList.add("active")
+    navLogo.innerHTML = lang.title["ru"]
+    navLinks[0].innerHTML = "ДОМ"
+    navLinks[1].innerHTML = "O"
+    navLinks[2].innerHTML = "СЕРВИС"
+    navLinks[3].innerHTML = "Портфолио"
+    navLinks[4].innerHTML = "Резюме"
+    navLinks[5].innerHTML = "БЛОГ"
+    navLinks[6].innerHTML = "КОНТАКТ"
+    header__section__h3.innerHTML = "Привет, Добро пожаловать"
+    header__section__logo.innerHTML = "Я Андерсон Купер"
+    header__section__text.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    header__section__link.innerHTML = "Свяжитесь с нами"
+    nav__logo1.innerHTML = "ОБО МНЕ"
+    header__section__text1.innerHTML = "Отрывки Lorem Ipsum доступны, но большинство из них претерпели изменения в той или иной форме, с добавлением юмора."
+    header__section__text2.innerHTML = "Отрывки Lorem Ipsum доступны, но большинство из них претерпели изменения в той или иной форме, с добавлением юмора."
+    header__section__link1.innerHTML = "Свяжитесь с нами"
+    nav__logo99.innerHTML = "Моя служба"
+    header__section__text3.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    service__card__h4.innerHTML = "Цифровой маркетинг"
+    service__card__h5.innerHTML = "Веб-разработка"
+    service__card__h9.innerHTML = "Креативный дизайн"
+    header__section__text4.innerHTML = "Существует множество вариантов фрагментов Lorem Ipsum, но большинство из них претерпели некоторые изменения"
+    header__section__text5.innerHTML = "Существует множество вариантов фрагментов Lorem Ipsum, но большинство из них претерпели некоторые изменения"
+    header__section__text6.innerHTML = "Существует множество вариантов фрагментов Lorem Ipsum, но большинство из них претерпели некоторые изменения"
+    info__top__h2.innerHTML = "Моё  Портфолио"
+    info__top__text.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора.="
+    exper__h2.innerHTML = "Мой опыт"
+    exper__text.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    cards__cardh.innerHTML = "июнь 2002 - 2020"
+    cards__card_h2.innerHTML = "Дизайнер UX/UI"
+    cards__card_h22.innerHTML = "Дизайнер UX/UI"
+    cards__card_h222.innerHTML = "Дизайнер UX/UI"
+    cards__cardh4.innerHTML = "фигма"
+    cards__cardh5.innerHTML = "фигма"
+    cards__cardh6.innerHTML = "фигма"
+
+    cards__card_text1.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    cards__card_text2.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    cards__card_text3.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    info__top__h100.innerHTML = "Свяжитесь со мной"
+    top__text.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них подверглось изменениям в той или иной форме, с добавлением юмора."
+    middle__text1.innerHTML = "Адрес _ 23 S 80 Road, Бенедикт, Небраска, 68316, США"
+    middle__text2.innerHTML = "Телефон _ +01 123 456 789"
+    middle__text3.innerHTML = "Электронная почта _ abc.xyz@gmail.com"
+    middle__text4.innerHTML = "Веб-сайт _ www.abc.xyz.com"
+    btn.innerHTML = "Свяжитесь с нами"
+    bottomh3.innerHTML = "Обо мне."
+    bottom__text.innerHTML = "Существует множество вариантов отрывков Lorem Ipsum, но большинство из них в той или иной форме подверглись изменениям."
+})
+eng.addEventListener("click", () => {
+    eng.classList.add("active")
+    ru.classList.remove("active")
+    navLogo.innerHTML = lang.title["eng"]
+    navLinks[0].innerHTML = "HOME"
+    navLinks[1].innerHTML = "ABOUT"
+    navLinks[2].innerHTML = "SERVICE"
+    navLinks[3].innerHTML = "PORTOFOLIO"
+    navLinks[4].innerHTML = "RESUME"
+    navLinks[5].innerHTML = "BLOG"
+    navLinks[6].innerHTML = "CONTACT"
+    header__section__h3.innerHTML = "Hello, Welcome"
+    header__section__logo.innerHTML = "I m Anderson Coper"
+    header__section__text.innerHTML = "There are many variations of passages ofLorem Ipsum available, but the majority havesuffered alteration in some form, by injected humour,"
+    header__section__link.innerHTML = "Contact us"
+    header__section__text1.innerHTML = "Passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some form, by injected humour,"
+    header__section__text2.innerHTML = "Passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some form, by injected humour,"
+    header__section__link1.innerHTML = "Contact us"
+    nav__logo99.innerHTML = "My Service"
+    header__section__text3.innerHTML = "There are many variations of passages ofLorem Ipsum available, but the majority havesuffered alteration in some form, by injected humour,"
+    service__card__h4.innerHTML = "Digital Marketing"
+    service__card__h5.innerHTML = "Web Devlopment"
+    service__card__h9.innerHTML = "Creative Graphic Design"
+    header__section__text4.innerHTML = "There are many variations of passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some"
+    header__section__text5.innerHTML = "There are many variations of passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some"
+    header__section__text6.innerHTML = "There are many variations of passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some"
+    info__top__h2.innerHTML = "MyPortfolio"
+    info__top__text.innerHTML = "There are many variations of passages ofLorem Ipsum available, but the majority havesuffered alteration in some form, by injected humour,"
+    exper__h2.innerHTML = "MyExperiences"
+    exper__text.innerHTML = "There are many variations of passages ofLorem Ipsum available, but the majority havesuffered alteration in some form, by injected humour,"
+    cards__cardh.innerHTML = "June-2002 - 2020"
+    cards__card_h2.innerHTML = "UX/UI Designer"
+    cards__card_h22.innerHTML = "UX/UI Designer"
+    cards__card_h222.innerHTML = "UX/UI Designer"
+    cards__cardh4.innerHTML = "Figma"
+    cards__cardh5.innerHTML = "Figma"
+    cards__cardh6.innerHTML = "Figma"
+    cards__card_text1.innerHTML = "There are many variations of passages of Lorem Ipsumav ailable, but the majority have suffered alteration in some"
+    cards__card_text2.innerHTML = "There are many variations of passages of Lorem Ipsumav ailable, but the majority have suffered alteration in some"
+    cards__card_text3.innerHTML = "There are many variations of passages of Lorem Ipsumav ailable, but the majority have suffered alteration in some"
+    info__top__h100.innerHTML = "ContactMe"
+    top__text.innerHTML = "There are many variations of passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some form, by injected humour,"
+    middle__text1.innerHTML = "Address _ 23 S 80 Road, Benedict,ne, 68316 United States"
+    middle__text2.innerHTML = "Phone _ +01 123 456 789"
+    middle__text3.innerHTML = "E mail _ abc.xyz@gmail.com"
+    middle__text4.innerHTML = "Website _ www.abc.xyz.com"
+    btn.innerHTML = "Contact Us"
+    bottomh3.innerHTML = "AboutMe"
+    bottom__text.innerHTML = "There are many variations of passages ofLorem Ipsumavailable, but the majority havesuffered alteration in some form,"
 })
